@@ -1,0 +1,36 @@
+{
+  "world-monitor": {
+    "name": "World Monitor",
+    "url": "https://www.worldmonitor.app/dashboard",
+    "shows": "the live dashboard, default view, not signed in",
+    "taken": "2026-12-11 05:42 UTC",
+    "film_pictures": 96
+  },
+  "gods-eye-view": {
+    "name": "God's Eye View",
+    "url": "https://godseyeview.ai/",
+    "shows": "the project's public page; the hosted globe at app.godseyeview.ai asks for an account, so it is not pictured",
+    "taken": "2026-12-11 05:35 UTC",
+    "film_pictures": 83
+  },
+  "gods-eye-view-features": {
+    "name": "God's Eye View",
+    "url": "https://godseyeview.ai/#product",
+    "shows": "the project's own clips of the product, on its public page",
+    "taken": "2026-12-11 05:38 UTC"
+  },
+  "osiris": {
+    "name": "OSIRIS",
+    "url": "https://osirisai.live",
+    "shows": "the live globe, default layers, not signed in",
+    "taken": "2026-12-11 05:38 UTC",
+    "film_pictures": 70
+  },
+  "warwatch": {
+    "name": "WarWatch",
+    "url": "https://www.war-watch.com/",
+    "shows": "the live war map, free tier, not signed in",
+    "taken": "2026-12-11 05:41 UTC",
+    "film_pictures": 68
+  }
+}

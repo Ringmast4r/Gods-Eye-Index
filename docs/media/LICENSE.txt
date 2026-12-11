@@ -1,0 +1,13 @@
+Whose pictures these are.
+
+screen-*.webp and live-*.webp are pictures and short recordings of other people's products: World Monitor, God's Eye View,
+OSIRIS and WarWatch, as their public pages looked to a visitor who was not signed in (tools/readme/screens.json says when).
+The products, their names and everything shown on their pages belong to their makers. They are shown here only to identify
+and compare the products this index lists. If you made one of them and want its picture changed or removed, open an issue.
+
+hero.webp, tile-*.webp and foot.webp were made for this repository and belong to Ringmast4r: the top hat, the eye, the
+tiles and the strip. You may show them when you write about this project or link to it. Please don't use them for anything
+else, don't change them and don't sell them. The screens inside them are the same pictures of other people's products.
+
+The two typefaces in them, Cinzel Decorative and DM Mono, are under the SIL Open Font License (see tools/readme/vendor/fonts).
+The dots of the continents come from Natural Earth (naturalearthdata.com), which is in the public domain.

@@ -1,0 +1,12 @@
+What is in this folder, and whose it is.
+
+hero.html, hero.js, type.html and tiles.html draw the top hat, the eye, the Earth and the tiles of the README. The drawings
+belong to Ringmast4r: you may read them and learn from them, but please don't use the drawings for anything else.
+
+The Python scripts here make the pictures: capture_screens.py, render_hero.py, capture_tiles.py and bake_land.py.
+screens.json is what capture_screens.py wrote down about each picture it took.
+
+land.json holds the dots of the continents, made by bake_land.py from Natural Earth's 1:110m land outline
+(naturalearthdata.com), which is in the public domain.
+
+three.js and the typefaces in vendor/ come with their own licences, which are next to them.
